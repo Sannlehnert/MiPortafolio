@@ -1,0 +1,37 @@
+[
+  {
+    "url": "/es/",
+    "status": 200,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "/en/projects/decision-lab/",
+    "status": 200,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "/es/proyectos/inexistente/",
+    "status": 404,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "/en/projects/inexistente/",
+    "status": 404,
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "/robots.txt",
+    "status": 200,
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "/sitemap.xml",
+    "status": 200,
+    "type": "application/xml; charset=utf-8"
+  },
+  {
+    "url": "/img/Santiago_Lehnert_Programador_CV.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  }
+]

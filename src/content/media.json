@@ -1,0 +1,242 @@
+{
+  "jineteando-catalogo-desktop.webp": {
+    "width": 1152,
+    "height": 648,
+    "variants": [
+      [
+        "jineteando-catalogo-desktop-360.webp",
+        360
+      ],
+      [
+        "jineteando-catalogo-desktop-720.webp",
+        720
+      ],
+      [
+        "jineteando-catalogo-desktop.webp",
+        1152
+      ]
+    ]
+  },
+  "jineteando-catalogo-mobile.webp": {
+    "width": 375,
+    "height": 812,
+    "variants": [
+      [
+        "jineteando-catalogo-mobile-360.webp",
+        360
+      ],
+      [
+        "jineteando-catalogo-mobile.webp",
+        375
+      ]
+    ]
+  },
+  "jineteando-detalle-desktop.webp": {
+    "width": 1152,
+    "height": 648,
+    "variants": [
+      [
+        "jineteando-detalle-desktop-360.webp",
+        360
+      ],
+      [
+        "jineteando-detalle-desktop-720.webp",
+        720
+      ],
+      [
+        "jineteando-detalle-desktop.webp",
+        1152
+      ]
+    ]
+  },
+  "jineteando-detalle-mobile.webp": {
+    "width": 375,
+    "height": 1717,
+    "variants": [
+      [
+        "jineteando-detalle-mobile-360.webp",
+        360
+      ],
+      [
+        "jineteando-detalle-mobile.webp",
+        375
+      ]
+    ]
+  },
+  "desicionlab.webp": {
+    "width": 1440,
+    "height": 774,
+    "variants": [
+      [
+        "desicionlab-360.webp",
+        360
+      ],
+      [
+        "desicionlab-720.webp",
+        720
+      ],
+      [
+        "desicionlab.webp",
+        1440
+      ]
+    ]
+  },
+  "rutabase-calculadora.webp": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      [
+        "rutabase-calculadora-360.webp",
+        360
+      ],
+      [
+        "rutabase-calculadora-720.webp",
+        720
+      ],
+      [
+        "rutabase-calculadora.webp",
+        1280
+      ]
+    ]
+  },
+  "devise-portada.webp": {
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      [
+        "devise-portada-360.webp",
+        360
+      ],
+      [
+        "devise-portada-720.webp",
+        720
+      ],
+      [
+        "devise-portada.webp",
+        1280
+      ]
+    ]
+  },
+  "fitbox.webp": {
+    "width": 900,
+    "height": 484,
+    "variants": [
+      [
+        "fitbox-360.webp",
+        360
+      ],
+      [
+        "fitbox-720.webp",
+        720
+      ],
+      [
+        "fitbox.webp",
+        900
+      ]
+    ]
+  },
+  "smash.webp": {
+    "width": 900,
+    "height": 506,
+    "variants": [
+      [
+        "smash-360.webp",
+        360
+      ],
+      [
+        "smash-720.webp",
+        720
+      ],
+      [
+        "smash.webp",
+        900
+      ]
+    ]
+  },
+  "gridbarber.webp": {
+    "width": 900,
+    "height": 487,
+    "variants": [
+      [
+        "gridbarber-360.webp",
+        360
+      ],
+      [
+        "gridbarber-720.webp",
+        720
+      ],
+      [
+        "gridbarber.webp",
+        900
+      ]
+    ]
+  },
+  "romamora.webp": {
+    "width": 900,
+    "height": 487,
+    "variants": [
+      [
+        "romamora-360.webp",
+        360
+      ],
+      [
+        "romamora-720.webp",
+        720
+      ],
+      [
+        "romamora.webp",
+        900
+      ]
+    ]
+  },
+  "figueroa.webp": {
+    "width": 900,
+    "height": 484,
+    "variants": [
+      [
+        "figueroa-360.webp",
+        360
+      ],
+      [
+        "figueroa-720.webp",
+        720
+      ],
+      [
+        "figueroa.webp",
+        900
+      ]
+    ]
+  },
+  "privacyshield.webp": {
+    "width": 900,
+    "height": 487,
+    "variants": [
+      [
+        "privacyshield-360.webp",
+        360
+      ],
+      [
+        "privacyshield-720.webp",
+        720
+      ],
+      [
+        "privacyshield.webp",
+        900
+      ]
+    ]
+  },
+  "portrait.webp": {
+    "width": 720,
+    "height": 900,
+    "variants": [
+      [
+        "portrait-360.webp",
+        360
+      ],
+      [
+        "portrait.webp",
+        720
+      ]
+    ]
+  }
+}

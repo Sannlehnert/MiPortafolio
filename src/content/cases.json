@@ -1,0 +1,342 @@
+{
+  "jineteando": {
+    "tagline": {
+      "es": "Un catálogo que continúa la conversación.",
+      "en": "A catalogue that keeps the conversation going."
+    },
+    "caption": {
+      "es": "Catálogo público real. Categorías, fotografías y precios.",
+      "en": "Actual public catalogue. Categories, photography and prices."
+    },
+    "technical": {
+      "title": {
+        "es": "Contenido, interfaz y consulta.",
+        "en": "Content, interface and enquiry."
+      },
+      "intro": {
+        "es": "Vue presenta el catálogo. La capa de infraestructura consulta Supabase y recupera productos, categorías e imágenes ordenadas. El panel de administración está implementado en el mismo proyecto.",
+        "en": "Vue presents the catalogue. The infrastructure layer queries Supabase for products, categories and ordered images. The administration interface is implemented in the same project."
+      },
+      "steps": [
+        {
+          "es": "Vistas y composables de catálogo",
+          "en": "Catalogue views and composables"
+        },
+        {
+          "es": "Consultas de productos e imágenes",
+          "en": "Product and image queries"
+        },
+        {
+          "es": "Servicios de Supabase",
+          "en": "Supabase services"
+        }
+      ],
+      "code": "  let query = clienteSupabase\n    .from('productos')\n    .select('*, categoria:categorias(nombre), imagenes_producto(orden, url)')\n\n  if (!admin) {\n    query = query.eq('activo', true)\n  }\n  const { data, error } = await query.order('nombre')",
+      "source": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/infrastructure/productos.ts#L17-L24",
+      "file": "productos.ts · 17–24",
+      "limit": {
+        "es": "Fragmento real del repositorio. El filtro de interfaz no sustituye las políticas de acceso de la base de datos.",
+        "en": "Actual repository excerpt. An interface filter does not replace database access policies."
+      }
+    },
+    "problem": {
+      "es": "Un comercio de productos regionales necesita mostrar su catálogo antes de responder consultas. La aplicación organiza esa exploración y permite continuar por WhatsApp con el producto identificado.",
+      "en": "A regional goods shop needs to present its catalogue before answering enquiries. The application organises browsing and lets customers continue through WhatsApp with the product identified."
+    },
+    "scope": {
+      "es": "Desarrollé el proyecto completo de forma individual: interfaz pública, navegación del catálogo, fichas, búsqueda, administración e integración con Supabase. El alcance es un catálogo administrable con consulta; no incluye un checkout de pagos.",
+      "en": "I developed the complete project independently: the public interface, catalogue navigation, product pages, search, administration and Supabase integration. Its scope is a managed catalogue with enquiries; it does not include a payment checkout."
+    },
+    "decisions": [
+      {
+        "es": "Separar vistas, composables, tipos y consultas para que la presentación no concentre las operaciones de datos.",
+        "en": "Separate views, composables, types and queries so presentation does not carry every data operation."
+      },
+      {
+        "es": "Usar Supabase como servicio de datos, autenticación y archivos. No se presenta como un backend Node.js propio.",
+        "en": "Use Supabase for data, authentication and files. This is not presented as a custom Node.js backend."
+      },
+      {
+        "es": "Conservar categorías, búsqueda y filtros en el recorrido público; la consulta de WhatsApp incorpora nombre y código del producto.",
+        "en": "Keep categories, search and filters in the public journey; WhatsApp enquiries include the product name and code."
+      }
+    ],
+    "operation": {
+      "es": "El visitante explora una categoría, abre una ficha y revisa su galería. Si quiere consultar, el enlace prepara el contexto del producto. En el repositorio, las vistas administrativas y sus servicios cubren productos, categorías, imágenes y configuración.",
+      "en": "Visitors browse a category, open a product page and inspect its gallery. When they enquire, the link prepares the product context. In the repository, administrative views and services cover products, categories, images and settings."
+    },
+    "evidence": {
+      "es": "El catálogo, la búsqueda con filtros, la ficha y el cambio de imágenes se revisaron en la aplicación pública. El destino de WhatsApp contenía el nombre y código del producto; no se envió un mensaje. Sin sesión, /admin redirige al inicio de sesión.",
+      "en": "The catalogue, filtered search, product page and image switching were reviewed in the public application. The WhatsApp destination included the product name and code; no message was sent. Without a session, /admin redirects to sign-in."
+    },
+    "limit": {
+      "es": "La administración se verificó en código, sin ejecutar operaciones privadas. Las políticas RLS y de Storage desplegadas no se validaron. No hay métricas comerciales confirmadas.",
+      "en": "Administration was verified in code without performing private operations. Deployed RLS and Storage policies were not validated. No business metrics have been confirmed."
+    },
+    "future": [
+      {
+        "es": "Versionar y probar las políticas de base de datos y Storage; revisar la autorización más allá del guard de interfaz.",
+        "en": "Version and test database and Storage policies; review authorisation beyond the interface guard."
+      },
+      {
+        "es": "Comprobar creación, edición y eliminación en un entorno de prueba con distintos roles.",
+        "en": "Check create, edit and delete flows in a test environment with different roles."
+      },
+      {
+        "es": "Completar imágenes sociales y datos estructurados, y medir el rendimiento de las páginas reales.",
+        "en": "Complete social images and structured data, and measure actual page performance."
+      }
+    ],
+    "sources": [
+      {
+        "label": {
+          "es": "Consultas de productos",
+          "en": "Product queries"
+        },
+        "url": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/infrastructure/productos.ts"
+      },
+      {
+        "label": {
+          "es": "Estado de autenticación",
+          "en": "Authentication state"
+        },
+        "url": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/stores/auth.ts"
+      }
+    ],
+    "detail": "assets/jineteando-detalle-desktop.webp",
+    "detailMobile": "assets/jineteando-detalle-mobile.webp",
+    "mobile": "assets/jineteando-catalogo-mobile.webp"
+  },
+  "decision-lab": {
+    "tagline": {
+      "es": "De una decisión a un resultado que se puede revisar.",
+      "en": "From a decision to an outcome you can review."
+    },
+    "caption": {
+      "es": "Dashboard original del proyecto en una demo local. Los números ilustran esa sesión, no resultados de negocio.",
+      "en": "Original project dashboard in a local demo. The numbers describe that session, not business outcomes."
+    },
+    "technical": {
+      "title": {
+        "es": "La regla vive en el servidor.",
+        "en": "The rule lives on the server."
+      },
+      "intro": {
+        "es": "El frontend Vue consume una API REST de Node.js y Express. Rutas, controladores, servicios y repositorios separan responsabilidades. Knex consulta PostgreSQL; el servicio impide cerrar una decisión sin resultado.",
+        "en": "The Vue frontend consumes a Node.js and Express REST API. Routes, controllers, services and repositories separate responsibilities. Knex queries PostgreSQL; the service prevents closing a decision without an outcome."
+      },
+      "steps": [
+        {
+          "es": "Vue + servicios Axios",
+          "en": "Vue + Axios services"
+        },
+        {
+          "es": "Express + reglas del servicio",
+          "en": "Express + service rules"
+        },
+        {
+          "es": "Knex + PostgreSQL",
+          "en": "Knex + PostgreSQL"
+        }
+      ],
+      "code": "    if (datos.estado === 'cerrada') {\n      const resultado = await baseDatos('resultados')\n        .where({ decision_id: id })\n        .first();\n      if (!resultado) {\n        throw new ErrorPersonalizado(\n          'No se puede cerrar una decisión sin registrar un resultado',\n          'Validacion'\n        );\n      }\n    }",
+      "source": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/servicios/decision.servicio.js#L31-L41",
+      "file": "decision.servicio.js · 31–41",
+      "limit": {
+        "es": "Regla verificada en código. Esta revisión no ejecutó escrituras ni una prueba autenticada de extremo a extremo.",
+        "en": "Rule verified in code. This review did not perform writes or an authenticated end-to-end test."
+      }
+    },
+    "problem": {
+      "es": "Guardar una decisión no alcanza para aprender de ella. El proyecto propone registrar su estado, asociarle un resultado y volver a observar el conjunto mediante un panel y reportes.",
+      "en": "Saving a decision is not enough to learn from it. The project records its state, attaches an outcome and makes the collection reviewable through a dashboard and reports."
+    },
+    "scope": {
+      "es": "Desarrollé el frontend y el backend completos de forma individual. El alcance implementado incluye autenticación, operaciones de decisiones, categorías, registro de resultados y endpoints de métricas, con una interfaz Vue para trabajar con esos datos.",
+      "en": "I independently developed the entire frontend and backend. The implemented scope includes authentication, decision operations, categories, outcome recording and metrics endpoints, with a Vue interface for working with those data."
+    },
+    "decisions": [
+      {
+        "es": "Separar el cliente de la API: los servicios Axios exponen las operaciones que consume la interfaz.",
+        "en": "Separate the client from the API: Axios services expose the operations consumed by the interface."
+      },
+      {
+        "es": "Aplicar la regla de cierre en el servicio del backend, después de comprobar que la decisión pertenece al usuario.",
+        "en": "Apply the closing rule in the backend service after checking that the decision belongs to the user."
+      },
+      {
+        "es": "Usar repositorios con Knex y PostgreSQL. Las consultas filtran por usuario y pueden incorporar estado, categoría y prioridad.",
+        "en": "Use repositories with Knex and PostgreSQL. Queries filter by user and can include state, category and priority."
+      },
+      {
+        "es": "Obtener resúmenes y evolución temporal desde consultas de datos, y presentarlos en componentes de gráficos.",
+        "en": "Retrieve summaries and time trends from data queries and present them in chart components."
+      }
+    ],
+    "operation": {
+      "es": "El cliente envía solicitudes a /api/decisiones y /api/metricas. Las rutas de decisiones incorporan autenticación y validación. El controlador delega en servicios; el repositorio consulta los registros del usuario. Para cerrar una decisión, el servicio comprueba primero la existencia de un resultado.",
+      "en": "The client sends requests to /api/decisiones and /api/metricas. Decision routes include authentication and validation. Controllers delegate to services; the repository queries the user’s records. To close a decision, the service first checks for an outcome."
+    },
+    "evidence": {
+      "es": "Se revisaron los dos repositorios: servicios del cliente, rutas REST, regla de cierre, consultas por usuario y configuración del cliente PostgreSQL. La captura del dashboard procede del portfolio existente y muestra una demo local. La aplicación pública presenta acceso mediante inicio de sesión.",
+      "en": "Both repositories were reviewed: client services, REST routes, closing rule, queries scoped to users and PostgreSQL client configuration. The dashboard capture comes from the existing portfolio and shows a local demo. The public application presents a sign-in screen."
+    },
+    "limit": {
+      "es": "La presencia de autenticación y filtros en código no equivale a una auditoría de seguridad. No se realizaron escrituras autenticadas ni se acreditan métricas de adopción o éxito. El commit revisado no se presume idéntico al despliegue actual.",
+      "en": "Authentication and filters in code do not constitute a security audit. No authenticated writes were performed, and no adoption or success metrics are claimed. The reviewed commit is not assumed to match the current deployment."
+    },
+    "future": [
+      {
+        "es": "Convertir las pruebas existentes en un comando ejecutable y documentar el entorno de prueba: package.json conserva test: \"...\".",
+        "en": "Make existing tests runnable and document the test environment: package.json still contains test: \"...\"."
+      },
+      {
+        "es": "Probar la regla de cierre, el aislamiento entre usuarios y los errores de API en un entorno controlado.",
+        "en": "Test the closing rule, isolation between users and API errors in a controlled environment."
+      },
+      {
+        "es": "Renovar las capturas del despliegue con datos de demostración preparados y ampliar la documentación de los endpoints.",
+        "en": "Refresh deployment screenshots using prepared demo data and expand endpoint documentation."
+      }
+    ],
+    "sources": [
+      {
+        "label": {
+          "es": "Regla de cierre en el backend",
+          "en": "Backend closing rule"
+        },
+        "url": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/servicios/decision.servicio.js"
+      },
+      {
+        "label": {
+          "es": "Repositorio y filtros por usuario",
+          "en": "Repository and user filters"
+        },
+        "url": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/repositorios/decision.repositorio.js"
+      },
+      {
+        "label": {
+          "es": "Cliente de la API",
+          "en": "API client"
+        },
+        "url": "https://github.com/Sannlehnert/decision-analytics-frontend/blob/2ffd592b477726ee41de89b702f2623c4426b8bf/src/services/api.js"
+      }
+    ]
+  },
+  "rutabase": {
+    "tagline": {
+      "es": "Poner las reglas del precio sobre la mesa.",
+      "en": "Put the pricing rules on the table."
+    },
+    "caption": {
+      "es": "Calculadora pública real. Distancia, tiempo, transporte y recargos se introducen de forma explícita.",
+      "en": "Actual public calculator. Distance, time, transport and surcharges are entered explicitly."
+    },
+    "technical": {
+      "title": {
+        "es": "Una función, un desglose.",
+        "en": "One function, one breakdown."
+      },
+      "intro": {
+        "es": "Una función TypeScript recibe datos del envío, parámetros del negocio y recargos. Calcula combustible y tiempo, agrega margen, aplica el mínimo y redondea. React presenta el resultado; localStorage conserva configuración e historial.",
+        "en": "A TypeScript function receives delivery data, business parameters and surcharges. It calculates fuel and time, adds margin, applies the minimum and rounds up. React presents the result; localStorage retains settings and history."
+      },
+      "steps": [
+        {
+          "es": "Formulario validado con Zod",
+          "en": "Form validated with Zod"
+        },
+        {
+          "es": "calcularPrecioEnvio()",
+          "en": "calcularPrecioEnvio()"
+        },
+        {
+          "es": "Desglose + almacenamiento local",
+          "en": "Breakdown + local storage"
+        }
+      ],
+      "code": "  const antesMinimo = subtotal + margen + totalRecargos;\n  let precioFinal = antesMinimo < params.montoMinimo ? params.montoMinimo : antesMinimo;\n\n  if (params.redondeoMultiplo > 0) {\n    precioFinal = Math.ceil(precioFinal / params.redondeoMultiplo) * params.redondeoMultiplo;\n  }",
+      "source": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/utilidades/calcularPrecioEnvio.ts#L22-L27",
+      "file": "calcularPrecioEnvio.ts · 22–27",
+      "limit": {
+        "es": "Fragmento real del repositorio. El MVP usa almacenamiento local: no tiene sincronización entre dispositivos.",
+        "en": "Actual repository excerpt. The MVP uses local storage: it does not synchronise between devices."
+      }
+    },
+    "problem": {
+      "es": "Cotizar un envío implica decidir cómo se combinan distancia, combustible, tiempo y recargos. RutaBase reúne esas variables en una herramienta que hace visible el desglose del precio.",
+      "en": "Quoting a delivery means deciding how distance, fuel, time and surcharges combine. RutaBase brings those variables into a tool that makes the price breakdown visible."
+    },
+    "scope": {
+      "es": "Desarrollé la aplicación completa de forma individual: formulario, validaciones, función de cálculo, configuración e historial local. Es un MVP frontend; no se presenta como una plataforma logística con servidor o seguimiento de repartos.",
+      "en": "I independently developed the complete application: form, validation, calculation function, settings and local history. It is a frontend MVP; it is not presented as a logistics platform with a server or delivery tracking."
+    },
+    "decisions": [
+      {
+        "es": "Mantener la fórmula en una función independiente de React, con entradas y salida tipadas.",
+        "en": "Keep the formula in a function independent of React, with typed inputs and output."
+      },
+      {
+        "es": "Validar distancia y tiempo positivos; limitar los parámetros mediante esquemas Zod.",
+        "en": "Validate positive distance and time; constrain settings through Zod schemas."
+      },
+      {
+        "es": "Calcular combustible con distancia de ida y vuelta; aplicar margen y recargos sobre el subtotal.",
+        "en": "Calculate fuel using round-trip distance; apply margin and surcharges to the subtotal."
+      },
+      {
+        "es": "Aplicar un importe mínimo antes de redondear hacia arriba. Guardar configuración e historial en el navegador.",
+        "en": "Apply a minimum amount before rounding up. Save settings and history in the browser."
+      }
+    ],
+    "operation": {
+      "es": "La persona ingresa origen, destino, kilómetros y minutos; selecciona transporte y recargos. El cálculo usa los parámetros de negocio configurados y devuelve combustible, tiempo, subtotal, margen, recargos y precio final. El historial se limita a las últimas 50 cotizaciones guardadas.",
+      "en": "The user enters origin, destination, kilometres and minutes, then selects transport and surcharges. The calculation uses configured business parameters and returns fuel, time, subtotal, margin, surcharges and final price. History is limited to the last 50 saved quotes."
+    },
+    "evidence": {
+      "es": "Se observó la calculadora pública y se revisaron la función calcularPrecioEnvio, los esquemas de validación y el servicio de almacenamiento. La captura corresponde a la interfaz publicada; la explicación reproduce las reglas presentes en el código.",
+      "en": "The public calculator was observed and calcularPrecioEnvio, validation schemas and the storage service were reviewed. The capture shows the published interface; the explanation reflects the rules in code."
+    },
+    "limit": {
+      "es": "La distancia y el tiempo son entradas manuales. El transporte no selecciona por sí solo una tabla de tarifas en la función revisada. Los valores por defecto requieren revisión de unidades: el combustible figura como 1.787 en el código. No se afirma integración con mapas ni una precisión comercial validada.",
+      "en": "Distance and time are manual inputs. Transport does not itself select a rate table in the reviewed function. Default units need review: fuel is written as 1.787 in code. No map integration or validated commercial accuracy is claimed."
+    },
+    "future": [
+      {
+        "es": "Revisar unidades monetarias y valores por defecto antes de usar el cálculo para cotizaciones reales.",
+        "en": "Review monetary units and default values before using calculations for real quotes."
+      },
+      {
+        "es": "Agregar pruebas de límites: mínimos, redondeo, recargos combinados y decimales.",
+        "en": "Add boundary tests for minimums, rounding, combined surcharges and decimals."
+      },
+      {
+        "es": "Validar el contenido leído de localStorage y ofrecer exportación o respaldo del historial.",
+        "en": "Validate values read from localStorage and provide history export or backup."
+      }
+    ],
+    "sources": [
+      {
+        "label": {
+          "es": "Función de cálculo",
+          "en": "Calculation function"
+        },
+        "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/utilidades/calcularPrecioEnvio.ts"
+      },
+      {
+        "label": {
+          "es": "Validaciones",
+          "en": "Validation schemas"
+        },
+        "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/validaciones/esquemas.ts"
+      },
+      {
+        "label": {
+          "es": "Persistencia local",
+          "en": "Local persistence"
+        },
+        "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/servicios/almacenamiento.ts"
+      }
+    ]
+  }
+}

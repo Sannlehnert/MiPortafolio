@@ -1,0 +1,116 @@
+{
+  "checks": [
+    {
+      "test": "Mobile menu keyboard open",
+      "pass": true
+    },
+    {
+      "test": "Mobile menu Escape and focus",
+      "pass": true
+    },
+    {
+      "test": "Skip link focuses main",
+      "pass": true
+    },
+    {
+      "test": "Hero selector Decision Lab",
+      "pass": true
+    },
+    {
+      "test": "Hero selector RutaBase",
+      "pass": true
+    },
+    {
+      "test": "Hero selector Jineteando Zapala",
+      "pass": true
+    },
+    {
+      "test": "Archive preview opens from home",
+      "pass": true
+    },
+    {
+      "test": "Back restores focus and position",
+      "pass": true,
+      "detail": {
+        "cls": "case-link",
+        "id": "featured-decision-lab",
+        "tag": "A",
+        "y": 1706
+      }
+    },
+    {
+      "test": "Viewer opens Jineteando Zapala",
+      "pass": true
+    },
+    {
+      "test": "Viewer Tab cycle and return Jineteando Zapala",
+      "pass": true,
+      "detail": {
+        "a": "viewer-scroll",
+        "b": "text-button",
+        "c": "viewer-scroll"
+      }
+    },
+    {
+      "test": "Viewer opens Decision Lab",
+      "pass": true
+    },
+    {
+      "test": "Viewer Tab cycle and return Decision Lab",
+      "pass": true,
+      "detail": {
+        "a": "viewer-scroll",
+        "b": "text-button",
+        "c": "viewer-scroll"
+      }
+    },
+    {
+      "test": "Viewer opens RutaBase",
+      "pass": true
+    },
+    {
+      "test": "Viewer Tab cycle and return RutaBase",
+      "pass": true,
+      "detail": {
+        "a": "viewer-scroll",
+        "b": "text-button",
+        "c": "viewer-scroll"
+      }
+    },
+    {
+      "test": "Language switch preserves case",
+      "pass": true
+    },
+    {
+      "test": "Next case stays in English",
+      "pass": true
+    },
+    {
+      "test": "Case opened and heading focus",
+      "pass": true,
+      "detail": {
+        "cls": "",
+        "id": "",
+        "tag": "H1",
+        "y": 0
+      }
+    },
+    {
+      "test": "Technical evidence Jineteando Zapala",
+      "pass": true
+    },
+    {
+      "test": "Technical evidence Decision Lab",
+      "pass": true
+    },
+    {
+      "test": "Technical evidence RutaBase",
+      "pass": true
+    },
+    {
+      "test": "Accessible copy result",
+      "pass": true
+    }
+  ],
+  "logs": []
+}

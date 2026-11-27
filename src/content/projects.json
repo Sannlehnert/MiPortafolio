@@ -1,0 +1,247 @@
+[
+  {
+    "id": "jineteando",
+    "name": "Jineteando Zapala",
+    "no": "01",
+    "theme": "paper",
+    "repo": "jineteando-zapala",
+    "live": "https://jineteandozapala.pages.dev/",
+    "image": "assets/jineteando-catalogo-desktop.webp",
+    "stack": "Vue 3 · TypeScript · Supabase · PostgreSQL",
+    "kind": {
+      "es": "Catálogo público + administración",
+      "en": "Public catalogue + administration"
+    },
+    "summary": {
+      "es": "Del catálogo a una consulta con contexto.",
+      "en": "From browsing to an enquiry with context."
+    },
+    "decision": {
+      "es": "Que la consulta lleve el producto como contexto.",
+      "en": "Keep the product in the conversation."
+    },
+    "caption": {
+      "es": "Catálogo público real. Categorías, fotografías y precios.",
+      "en": "Actual public catalogue. Categories, photography and prices."
+    },
+    "alt": {
+      "es": "Interfaz de Jineteando Zapala: catálogo de boinas con categorías, fotografías y precios.",
+      "en": "Jineteando Zapala interface: beret catalogue with categories, photographs and prices."
+    },
+    "capture": {
+      "es": "Captura pública · octubre de 2026",
+      "en": "Public capture · October 2026"
+    },
+    "slug": "jineteando-zapala"
+  },
+  {
+    "id": "decision-lab",
+    "name": "Decision Lab",
+    "no": "02",
+    "theme": "dark",
+    "repo": "decision-analytics-frontend",
+    "backend": "decision-analytics-backend",
+    "live": "https://decision-lab-self.vercel.app/",
+    "image": "assets/desicionlab.webp",
+    "stack": "Vue 3 · Node.js · Express · PostgreSQL",
+    "kind": {
+      "es": "Frontend + API REST + base de datos",
+      "en": "Frontend + REST API + database"
+    },
+    "summary": {
+      "es": "Registrar decisiones. Revisar sus resultados.",
+      "en": "Record decisions. Review their outcomes."
+    },
+    "decision": {
+      "es": "Una decisión no se cierra sin registrar un resultado.",
+      "en": "A decision cannot close without a recorded outcome."
+    },
+    "caption": {
+      "es": "Dashboard original del proyecto en una demo local. Los números ilustran esa sesión, no resultados de negocio.",
+      "en": "Original project dashboard in a local demo. The numbers describe that session, not business outcomes."
+    },
+    "alt": {
+      "es": "Captura original de Decision Lab: dashboard con total de decisiones, estados, resultados y gráficos.",
+      "en": "Original Decision Lab capture: dashboard with decision totals, states, outcomes and charts."
+    },
+    "capture": {
+      "es": "Captura original del portfolio · demo local",
+      "en": "Original portfolio capture · local demo"
+    }
+  },
+  {
+    "id": "rutabase",
+    "name": "RutaBase",
+    "no": "03",
+    "theme": "cobalt",
+    "repo": "calculadora-envios",
+    "live": "https://rutabase.netlify.app/",
+    "image": "assets/rutabase-calculadora.webp",
+    "stack": "React · TypeScript · Zod · localStorage",
+    "kind": {
+      "es": "Herramienta de cálculo + lógica de negocio",
+      "en": "Calculation tool + business logic"
+    },
+    "summary": {
+      "es": "Un precio explicado, componente por componente.",
+      "en": "A price explained, component by component."
+    },
+    "decision": {
+      "es": "Separar el cálculo de la interfaz que lo presenta.",
+      "en": "Separate the calculation from the interface that presents it."
+    },
+    "caption": {
+      "es": "Calculadora pública real. Distancia, tiempo, transporte y recargos se introducen de forma explícita.",
+      "en": "Actual public calculator. Distance, time, transport and surcharges are entered explicitly."
+    },
+    "alt": {
+      "es": "Interfaz real de RutaBase: calculadora de envíos con origen, destino, distancia, tiempo y recargos.",
+      "en": "Actual RutaBase interface: delivery calculator with origin, destination, distance, time and surcharges."
+    },
+    "capture": {
+      "es": "Captura pública · noviembre de 2026",
+      "en": "Public capture · November 2026"
+    }
+  },
+  {
+    "id": "devise",
+    "name": "Devise Latam",
+    "repo": "Devise",
+    "live": "https://deviselatam.netlify.app/",
+    "image": "assets/devise-portada.webp",
+    "kind": {
+      "es": "Sitio web / audiovisual",
+      "en": "Website / audiovisual"
+    },
+    "description": {
+      "es": "Sitio de presentación de Devise Latam con contenido audiovisual y movimiento. Un proyecto para explorar ritmo, composición y desarrollo de una presencia digital.",
+      "en": "Presentation website for Devise Latam with audiovisual content and motion. A project exploring rhythm, composition and the development of a digital presence."
+    },
+    "note": {
+      "es": "Captura pública del sitio. Marcas y contenido pertenecen a sus titulares.",
+      "en": "Public website capture. Brands and content belong to their owners."
+    },
+    "featured": true,
+    "stack": "React · Vite · Tailwind CSS"
+  },
+  {
+    "id": "fitbox",
+    "name": "FitBox",
+    "repo": "FrontendFitBox",
+    "live": "https://fit-box.netlify.app/",
+    "image": "assets/fitbox.webp",
+    "kind": {
+      "es": "Frontend / gestión de gimnasio",
+      "en": "Frontend / gym management"
+    },
+    "description": {
+      "es": "Frontend de una aplicación para gestión de gimnasio. La demo pública presenta una pantalla de acceso.",
+      "en": "Frontend of a gym management application. The public demo presents a sign-in screen."
+    },
+    "note": {
+      "es": "Captura original del portfolio. Operación privada no validada.",
+      "en": "Original portfolio capture. Private operations not validated."
+    },
+    "stack": "React · Vite"
+  },
+  {
+    "id": "smash",
+    "name": "Smash House",
+    "repo": "CarritoComidasFrontend",
+    "live": "https://smash-house-ten.vercel.app/",
+    "image": "assets/smash.webp",
+    "kind": {
+      "es": "Pedidos / simulación local",
+      "en": "Orders / local simulation"
+    },
+    "description": {
+      "es": "Interfaz de pedidos de comida. El código revisado utiliza IndexedDB, un simulador y BroadcastChannel para coordinar estados locales.",
+      "en": "Food ordering interface. Reviewed code uses IndexedDB, a simulator and BroadcastChannel to coordinate local state."
+    },
+    "note": {
+      "es": "Captura original. No se atribuye un servicio Socket.IO verificado.",
+      "en": "Original capture. No verified Socket.IO service is claimed."
+    },
+    "stack": "React · IndexedDB · BroadcastChannel"
+  },
+  {
+    "id": "grid",
+    "name": "Grid Barbers",
+    "repo": "FrontendGridBarbers",
+    "live": "https://gridbarbers.netlify.app/",
+    "image": "assets/gridbarber.webp",
+    "kind": {
+      "es": "Interfaz / reservas",
+      "en": "Interface / booking"
+    },
+    "description": {
+      "es": "Recorrido público para elegir barbero, servicio, fecha y horario. La revisión no creó una reserva.",
+      "en": "Public journey to choose a barber, service, date and time. No booking was created during review."
+    },
+    "note": {
+      "es": "Captura original del portfolio.",
+      "en": "Original portfolio capture."
+    },
+    "stack": "React · Vite"
+  },
+  {
+    "id": "roma",
+    "name": "Roma Mora",
+    "repo": "RomaMora-Mejorado",
+    "live": "https://romamora.netlify.app/",
+    "image": "assets/romamora.webp",
+    "kind": {
+      "es": "Catálogo / espejos",
+      "en": "Catalogue / mirrors"
+    },
+    "description": {
+      "es": "Sitio de espejos con catálogo y filtro de color.",
+      "en": "Mirror website with a catalogue and colour filter."
+    },
+    "note": {
+      "es": "Captura original del portfolio.",
+      "en": "Original portfolio capture."
+    },
+    "stack": "React · Vite"
+  },
+  {
+    "id": "figueroa",
+    "name": "Cooperativa Figueroa",
+    "repo": "Cooperativa-Figueroa",
+    "live": "https://cooperativafigueroa.netlify.app/",
+    "image": "assets/figueroa.webp",
+    "kind": {
+      "es": "Sitio web / servicios",
+      "en": "Website / services"
+    },
+    "description": {
+      "es": "Sitio de servicios con recorrido hacia una consulta o presupuesto.",
+      "en": "Service website with a journey towards an enquiry or quote."
+    },
+    "note": {
+      "es": "Captura original. No se atribuyen garantías comerciales a su desarrollador.",
+      "en": "Original capture. Business guarantees are not attributed to its developer."
+    },
+    "stack": "React · Vite"
+  },
+  {
+    "id": "privacy",
+    "name": "Privacy Shield",
+    "repo": "Privacy-Shield",
+    "live": "https://privacishield.netlify.app/",
+    "image": "assets/privacyshield.webp",
+    "kind": {
+      "es": "Aplicación web / análisis",
+      "en": "Web application / analysis"
+    },
+    "description": {
+      "es": "Interfaz web de análisis de URL y archivos. La eficacia de detección no fue evaluada.",
+      "en": "Web interface for URL and file analysis. Detection effectiveness was not evaluated."
+    },
+    "note": {
+      "es": "Captura original. Se presenta como aplicación web.",
+      "en": "Original capture. Presented as a web application."
+    },
+    "stack": "JavaScript · HTML · CSS"
+  }
+]
