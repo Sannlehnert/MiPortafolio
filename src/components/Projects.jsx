@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { archivePath, casePath, featured, localize } from '../content/site.js';
 import { Screenshot } from './Media.jsx';
+import { useHydrated } from './useHydrated.js';
 
 const github = repo => 'https://github.com/Sannlehnert/' + repo;
 
@@ -19,6 +20,7 @@ export function ProjectLinks({ project, t }) {
 }
 
 export function ProjectPicker({ lang, t }) {
+  const ready = useHydrated();
   const [selected, setSelected] = useState(0);
   const project = featured[selected];
   const caption = localize(lang, project.capture);
@@ -35,7 +37,7 @@ export function ProjectPicker({ lang, t }) {
         </figcaption>
       </figure>
       <div className="picks" role="group" aria-label={t.heroSelect}>
-        {featured.map((item, index) => <button key={item.id} type="button"
+        {featured.map((item, index) => <button key={item.id} type="button" disabled={!ready}
           aria-label={item.name} aria-pressed={index === selected} onClick={() => setSelected(index)}>{item.no}</button>)}
       </div>
     </aside>

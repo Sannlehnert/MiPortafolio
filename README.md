@@ -31,5 +31,7 @@ Para repetir axe en PowerShell, ejecutá `$env:PORTFOLIO_QA='1'; npm run preview
 - [Informe, arquitectura y checklist](docs/entrega-v2-2.md)
 - [Inventario y evidencia técnica](docs/evidencia-proyectos.md)
 - [Seguimiento de los 28 hallazgos originales](docs/auditoria-seguimiento.md)
+- [Control de calidad final de V2.2](docs/control-calidad-v2-2.md)
+- [Checklist de publicación](docs/checklist-publicacion-v2-2.md)
 
 La salida de despliegue preparada es `dist/`. La presente revisión se realizó en `feat/portfolio-v2-2` sobre el commit base `c15ff1e`, desde una copia limpia. La publicación requiere autorización expresa.

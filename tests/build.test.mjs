@@ -85,3 +85,22 @@ test('sitemap, robots, favicon and unchanged CV are actual assets', async () => 
     assert.ok(missing.includes('content="noindex"'));
   }
 });
+
+test('prerendered mobile navigation is native and React-only controls await hydration', async () => {
+  for (const lang of ['es', 'en']) {
+    const home = await page('/' + lang + '/');
+    assert.match(home, /<details class="menu-disclosure"><summary[^>]+aria-controls="mobile-navigation"[\s\S]+?<nav id="mobile-navigation"/);
+    assert.equal([...home.matchAll(/<button[^>]+disabled=""[^>]+aria-pressed=/g)].length, 3);
+    assert.match(home, /<button[^>]+class="text-button copy-button" disabled=""/);
+    assert.ok(home.includes('href="#projects"'));
+    assert.ok(home.includes('href="' + cv + '"'));
+    for (const project of featured) {
+      const html = await page(casePath(lang, project));
+      for (const view of ['interface', 'system']) {
+        assert.match(html, new RegExp('<button[^>]+disabled=""[^>]+aria-controls="case-view-' + view + '"'));
+      }
+      assert.match(html, /<button class="button outline" type="button" disabled=""/);
+      assert.ok(html.includes(project.live));
+    }
+  }
+});

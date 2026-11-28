@@ -24,7 +24,7 @@ export default function App({ route, CasePage }) {
     <a href="#content" className="skip">{t.skip}</a>
     <div id="top" />
     <Header route={route} t={t} />
-    <main id="content" tabIndex={-1}>{page}</main>
+    <main id="content" className={kind === 'home' ? 'home-page' : undefined} tabIndex={-1}>{page}</main>
     <Contact t={t} />
     <Footer t={t} />
   </>;

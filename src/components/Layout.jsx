@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { archivePath, cv, email, homePath, profiles, routePath } from '../content/site.js';
+import { useHydrated } from './useHydrated.js';
 
 export function CvLink({ t, className }) {
   return <a href={cv} className={className} target="_blank" rel="noreferrer">
@@ -7,16 +8,30 @@ export function CvLink({ t, className }) {
   </a>;
 }
 
+function Navigation({ route, t, mobile = false, onClick }) {
+  const home = homePath(route.lang);
+  return (
+    <nav id={mobile ? 'mobile-navigation' : 'site-navigation'}
+      className={mobile ? 'mobile-nav' : 'desktop-nav'} aria-label={t.nav} onClick={onClick}>
+      <a href={home + '#about'}>{t.about}</a>
+      <a href={home + '#projects'}>{t.work}</a>
+      <a id={mobile ? 'nav-archive-mobile' : 'nav-archive'} href={archivePath(route.lang)}
+        aria-current={route.kind === 'archive' ? 'page' : undefined}>{t.archive}</a>
+      <a href={home + '#contact'}>{t.contact}</a>
+    </nav>
+  );
+}
+
 export function Header({ route, t }) {
-  const [open, setOpen] = useState(false);
+  const menu = useRef(null);
   const trigger = useRef(null);
   const other = route.lang === 'es' ? 'en' : 'es';
   const home = homePath(route.lang);
   const languageLabel = t[other === 'en' ? 'english' : 'spanish'];
 
   function closeOnEscape(event) {
-    if (open && event.key === 'Escape') {
-      setOpen(false);
+    if (menu.current.open && event.key === 'Escape') {
+      menu.current.open = false;
       trigger.current.focus();
     }
   }
@@ -31,22 +46,25 @@ export function Header({ route, t }) {
         <a className="signature" href={home} aria-label={t.home + ' · Santiago Lehnert'}>
           <span aria-hidden="true">[</span><span className="signature-name">santiago<br />lehnert</span><span aria-hidden="true">]</span>
         </a>
-        <nav id="site-navigation" aria-label={t.nav} data-open={open} onClick={() => setOpen(false)}>
-          <a href={home + '#about'}>{t.about}</a>
-          <a href={home + '#projects'}>{t.work}</a>
-          <a id="nav-archive" href={archivePath(route.lang)} aria-current={route.kind === 'archive' ? 'page' : undefined}>{t.archive}</a>
-          <a href={home + '#contact'}>{t.contact}</a>
-        </nav>
+        <Navigation route={route} t={t} />
         <a id="nav-language" className="language" href={routePath(route, other)} hrefLang={other} lang={other}
           aria-label={languageLabel} onClick={changeLanguage}>{other.toUpperCase()}</a>
-        <button className="menu-toggle" type="button" ref={trigger} aria-expanded={open} aria-controls="site-navigation"
-          onClick={() => setOpen(value => !value)}>{open ? t.close : t.menu} <span aria-hidden="true">{open ? '−' : '+'}</span></button>
+        <details className="menu-disclosure" ref={menu} suppressHydrationWarning>
+          <summary className="menu-toggle" ref={trigger} aria-controls="mobile-navigation">
+            <span className="menu-closed">{t.menu} <span aria-hidden="true">+</span></span>
+            <span className="menu-open">{t.close} <span aria-hidden="true">−</span></span>
+          </summary>
+          <Navigation route={route} t={t} mobile onClick={event => {
+            if (event.target.closest('a')) menu.current.open = false;
+          }} />
+        </details>
       </div>
     </header>
   );
 }
 
 export function Contact({ t }) {
+  const ready = useHydrated();
   const [status, setStatus] = useState('');
   async function copyAddress() {
     try {
@@ -63,7 +81,7 @@ export function Contact({ t }) {
           <p>{t.contactIntro}</p>
           <div>
             <a className="email" href={'mailto:' + email}>{email}</a>
-            <button type="button" className="text-button copy-button" onClick={copyAddress}>{t.copy}</button>
+            <button type="button" className="text-button copy-button" disabled={!ready} onClick={copyAddress}>{t.copy}</button>
             <p className="copy-status" role="status">{status}</p>
           </div>
         </div>

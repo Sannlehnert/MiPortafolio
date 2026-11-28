@@ -1,6 +1,7 @@
 import { useId, useState } from 'react';
 import { ProjectLinks } from '../components/Projects.jsx';
 import { Screenshot, ScreenshotDialog } from '../components/Media.jsx';
+import { useHydrated } from '../components/useHydrated.js';
 import { archivePath, casePath, featured, localize, sectionIds } from '../content/site.js';
 import cases from '../content/cases.json';
 
@@ -21,6 +22,7 @@ function TechnicalEvidence({ technical, l, t, id }) {
 }
 
 function CaseEvidence({ project, l, t }) {
+  const ready = useHydrated();
   const [view, setView] = useState('interface');
   const [detail, setDetail] = useState(false);
   const [opened, setOpened] = useState(null);
@@ -31,19 +33,19 @@ function CaseEvidence({ project, l, t }) {
   return (
     <section className="case-evidence" aria-label={t.gallery}>
       <div className="evidence-switch" role="group" aria-label={t.modes}>
-        {[['interface', t.interface], ['system', t.system]].map(([key, label]) => <button type="button" key={key}
+        {[['interface', t.interface], ['system', t.system]].map(([key, label]) => <button type="button" key={key} disabled={!ready}
           aria-pressed={view === key} aria-controls={'case-view-' + key} onClick={() => setView(key)}>{label}</button>)}
       </div>
       <div id="case-view-interface" hidden={view !== 'interface'}>
         {project.detail && <div className="detail-options" role="group" aria-label={t.gallery}>
-          <button type="button" aria-pressed={!detail} onClick={() => setDetail(false)}>{t.catalogue}</button>
-          <button type="button" aria-pressed={detail} onClick={() => setDetail(true)}>{t.detail}</button>
+          <button type="button" disabled={!ready} aria-pressed={!detail} onClick={() => setDetail(false)}>{t.catalogue}</button>
+          <button type="button" disabled={!ready} aria-pressed={detail} onClick={() => setDetail(true)}>{t.detail}</button>
         </div>}
         <figure className="case-figure">
           <Screenshot path={path} mobile={mobile} alt={alt} sizes="(min-width: 1300px) 1150px, 90vw" priority />
           <figcaption>{l(project.caption)}</figcaption>
         </figure>
-        <button className="button outline" type="button" onClick={event => {
+        <button className="button outline" type="button" disabled={!ready} onClick={event => {
           setOpened({ opener: event.currentTarget, title: project.name + ' / ' + t.enlarge, path, alt });
         }}>{t.enlarge} <span aria-hidden="true">↗</span></button>
       </div>
