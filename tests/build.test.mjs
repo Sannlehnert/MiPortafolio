@@ -104,3 +104,17 @@ test('prerendered mobile navigation is native and React-only controls await hydr
     }
   }
 });
+
+test('immutable caching is limited to exact URLs of generated Vite assets', async () => {
+  const headers = await page('/_headers');
+  const paths = headers.trim().split('\n\n').map(rule => {
+    const match = rule.match(/^(\/assets\/[\w.-]+-[\w-]{8}\.[\w.]+)\n {2}Cache-Control: public, max-age=31536000, immutable$/);
+    assert.ok(match, 'Expected an exact fingerprinted asset path: ' + rule);
+    return match[1];
+  });
+  assert.equal(new Set(paths).size, paths.length);
+  assert.ok(paths.some(path => path.endsWith('.css')));
+  assert.ok(paths.some(path => path.endsWith('.js')));
+  assert.ok(paths.some(path => path.endsWith('.webp')));
+  await Promise.all(paths.map(path => page(path)));
+});

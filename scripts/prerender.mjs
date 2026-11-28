@@ -6,6 +6,14 @@ const output = resolve('dist');
 const template = await readFile(resolve(output, 'index.html'), 'utf8');
 const manifest = JSON.parse(await readFile(resolve(output, '.vite', 'manifest.json'), 'utf8'));
 const caseScript = manifest['src/pages/Case.jsx'].file;
+// Netlify matches header rules by URL, including requests that return 404.
+// Generate exact paths from Vite's fingerprinted output instead of a wildcard.
+const versionedAssets = [...new Set(Object.values(manifest).flatMap(({ file, css = [], assets = [] }) =>
+  [file, ...css, ...assets].filter(path => path.startsWith('assets/'))
+))].sort();
+await writeFile(resolve(output, '_headers'), versionedAssets.map(path =>
+  '/' + path + '\n  Cache-Control: public, max-age=31536000, immutable\n'
+).join('\n'));
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 }[char]));
