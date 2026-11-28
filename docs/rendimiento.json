@@ -1,0 +1,347 @@
+[
+  {
+    "form": "mobile",
+    "width": 390,
+    "run": 1,
+    "lcp": 68,
+    "cls": 0.0019221121306050326,
+    "resources": [
+      {
+        "path": "/es/",
+        "bytes": 4840,
+        "body": 4540
+      },
+      {
+        "path": "/assets/index-BF1yKa7U.js",
+        "bytes": 41115,
+        "body": 40815
+      },
+      {
+        "path": "/assets/Projects-Poh7s7lg.js",
+        "bytes": 10559,
+        "body": 10259
+      },
+      {
+        "path": "/assets/index-D0kXYdst.css",
+        "bytes": 3822,
+        "body": 3522
+      },
+      {
+        "path": "/assets/jineteando-catalogo-desktop-720-BYl5DhNK.webp",
+        "bytes": 29070,
+        "body": 28770
+      },
+      {
+        "path": "/assets/bricolage-0-C5Lc8Qmc.woff2",
+        "bytes": 131848,
+        "body": 131548
+      },
+      {
+        "path": "/assets/plex-0-DMJ8VG8y.woff2",
+        "bytes": 15008,
+        "body": 14708
+      },
+      {
+        "path": "/assets/desicionlab-360-EjufkEM5.webp",
+        "bytes": 4210,
+        "body": 3910
+      },
+      {
+        "path": "/assets/portrait-360-MA_cuXh1.webp",
+        "bytes": 12476,
+        "body": 12176
+      }
+    ],
+    "transfer": 252948
+  },
+  {
+    "form": "mobile",
+    "width": 390,
+    "run": 2,
+    "lcp": 72,
+    "cls": 0.0018908496715969241,
+    "resources": [
+      {
+        "path": "/es/",
+        "bytes": 4840,
+        "body": 4540
+      },
+      {
+        "path": "/assets/index-BF1yKa7U.js",
+        "bytes": 41115,
+        "body": 40815
+      },
+      {
+        "path": "/assets/jineteando-catalogo-desktop-720-BYl5DhNK.webp",
+        "bytes": 29070,
+        "body": 28770
+      },
+      {
+        "path": "/assets/index-D0kXYdst.css",
+        "bytes": 3822,
+        "body": 3522
+      },
+      {
+        "path": "/assets/Projects-Poh7s7lg.js",
+        "bytes": 10559,
+        "body": 10259
+      },
+      {
+        "path": "/assets/bricolage-0-C5Lc8Qmc.woff2",
+        "bytes": 131848,
+        "body": 131548
+      },
+      {
+        "path": "/assets/plex-0-DMJ8VG8y.woff2",
+        "bytes": 15008,
+        "body": 14708
+      },
+      {
+        "path": "/assets/portrait-360-MA_cuXh1.webp",
+        "bytes": 12476,
+        "body": 12176
+      },
+      {
+        "path": "/assets/desicionlab-360-EjufkEM5.webp",
+        "bytes": 4210,
+        "body": 3910
+      }
+    ],
+    "transfer": 252948
+  },
+  {
+    "form": "mobile",
+    "width": 390,
+    "run": 3,
+    "lcp": 68,
+    "cls": 0.0018908496715969241,
+    "resources": [
+      {
+        "path": "/es/",
+        "bytes": 4840,
+        "body": 4540
+      },
+      {
+        "path": "/assets/index-BF1yKa7U.js",
+        "bytes": 41115,
+        "body": 40815
+      },
+      {
+        "path": "/assets/Projects-Poh7s7lg.js",
+        "bytes": 10559,
+        "body": 10259
+      },
+      {
+        "path": "/assets/index-D0kXYdst.css",
+        "bytes": 3822,
+        "body": 3522
+      },
+      {
+        "path": "/assets/jineteando-catalogo-desktop-720-BYl5DhNK.webp",
+        "bytes": 29070,
+        "body": 28770
+      },
+      {
+        "path": "/assets/bricolage-0-C5Lc8Qmc.woff2",
+        "bytes": 131848,
+        "body": 131548
+      },
+      {
+        "path": "/assets/plex-0-DMJ8VG8y.woff2",
+        "bytes": 15008,
+        "body": 14708
+      },
+      {
+        "path": "/assets/portrait-360-MA_cuXh1.webp",
+        "bytes": 12476,
+        "body": 12176
+      },
+      {
+        "path": "/assets/desicionlab-360-EjufkEM5.webp",
+        "bytes": 4210,
+        "body": 3910
+      }
+    ],
+    "transfer": 252948
+  },
+  {
+    "form": "desktop",
+    "width": 1440,
+    "run": 1,
+    "lcp": 84,
+    "cls": 0.008592907800690813,
+    "resources": [
+      {
+        "path": "/es/",
+        "bytes": 4840,
+        "body": 4540
+      },
+      {
+        "path": "/assets/index-BF1yKa7U.js",
+        "bytes": 41115,
+        "body": 40815
+      },
+      {
+        "path": "/assets/jineteando-catalogo-desktop-720-BYl5DhNK.webp",
+        "bytes": 29070,
+        "body": 28770
+      },
+      {
+        "path": "/assets/index-D0kXYdst.css",
+        "bytes": 3822,
+        "body": 3522
+      },
+      {
+        "path": "/assets/Projects-Poh7s7lg.js",
+        "bytes": 10559,
+        "body": 10259
+      },
+      {
+        "path": "/assets/bricolage-0-C5Lc8Qmc.woff2",
+        "bytes": 131848,
+        "body": 131548
+      },
+      {
+        "path": "/assets/plex-0-DMJ8VG8y.woff2",
+        "bytes": 15008,
+        "body": 14708
+      },
+      {
+        "path": "/assets/portrait-360-MA_cuXh1.webp",
+        "bytes": 12476,
+        "body": 12176
+      },
+      {
+        "path": "/assets/desicionlab-720-Cl2MC5lE.webp",
+        "bytes": 10180,
+        "body": 9880
+      },
+      {
+        "path": "/assets/rutabase-calculadora-720-qPXJXgZ6.webp",
+        "bytes": 6812,
+        "body": 6512
+      }
+    ],
+    "transfer": 265730
+  },
+  {
+    "form": "desktop",
+    "width": 1440,
+    "run": 2,
+    "lcp": 64,
+    "cls": 0.008592907800690813,
+    "resources": [
+      {
+        "path": "/es/",
+        "bytes": 4840,
+        "body": 4540
+      },
+      {
+        "path": "/assets/index-BF1yKa7U.js",
+        "bytes": 41115,
+        "body": 40815
+      },
+      {
+        "path": "/assets/Projects-Poh7s7lg.js",
+        "bytes": 10559,
+        "body": 10259
+      },
+      {
+        "path": "/assets/jineteando-catalogo-desktop-720-BYl5DhNK.webp",
+        "bytes": 29070,
+        "body": 28770
+      },
+      {
+        "path": "/assets/index-D0kXYdst.css",
+        "bytes": 3822,
+        "body": 3522
+      },
+      {
+        "path": "/assets/bricolage-0-C5Lc8Qmc.woff2",
+        "bytes": 131848,
+        "body": 131548
+      },
+      {
+        "path": "/assets/plex-0-DMJ8VG8y.woff2",
+        "bytes": 15008,
+        "body": 14708
+      },
+      {
+        "path": "/assets/portrait-360-MA_cuXh1.webp",
+        "bytes": 12476,
+        "body": 12176
+      },
+      {
+        "path": "/assets/desicionlab-720-Cl2MC5lE.webp",
+        "bytes": 10180,
+        "body": 9880
+      },
+      {
+        "path": "/assets/rutabase-calculadora-720-qPXJXgZ6.webp",
+        "bytes": 6812,
+        "body": 6512
+      }
+    ],
+    "transfer": 265730
+  },
+  {
+    "form": "desktop",
+    "width": 1440,
+    "run": 3,
+    "lcp": 72,
+    "cls": 0.008592907800690813,
+    "resources": [
+      {
+        "path": "/es/",
+        "bytes": 4840,
+        "body": 4540
+      },
+      {
+        "path": "/assets/index-BF1yKa7U.js",
+        "bytes": 41115,
+        "body": 40815
+      },
+      {
+        "path": "/assets/index-D0kXYdst.css",
+        "bytes": 3822,
+        "body": 3522
+      },
+      {
+        "path": "/assets/Projects-Poh7s7lg.js",
+        "bytes": 10559,
+        "body": 10259
+      },
+      {
+        "path": "/assets/jineteando-catalogo-desktop-720-BYl5DhNK.webp",
+        "bytes": 29070,
+        "body": 28770
+      },
+      {
+        "path": "/assets/bricolage-0-C5Lc8Qmc.woff2",
+        "bytes": 131848,
+        "body": 131548
+      },
+      {
+        "path": "/assets/plex-0-DMJ8VG8y.woff2",
+        "bytes": 15008,
+        "body": 14708
+      },
+      {
+        "path": "/assets/desicionlab-720-Cl2MC5lE.webp",
+        "bytes": 10180,
+        "body": 9880
+      },
+      {
+        "path": "/assets/rutabase-calculadora-720-qPXJXgZ6.webp",
+        "bytes": 6812,
+        "body": 6512
+      },
+      {
+        "path": "/assets/portrait-360-MA_cuXh1.webp",
+        "bytes": 12476,
+        "body": 12176
+      }
+    ],
+    "transfer": 265730
+  }
+]

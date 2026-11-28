@@ -1,0 +1,206 @@
+[
+  {
+    "width": 390,
+    "path": "/es/",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            "a[href$=\"#projects\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "passes": 24
+  },
+  {
+    "width": 390,
+    "path": "/es/proyectos/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 24
+  },
+  {
+    "width": 390,
+    "path": "/es/proyectos/jineteando-zapala/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 390,
+    "path": "/es/proyectos/decision-lab/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 390,
+    "path": "/es/proyectos/rutabase/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 390,
+    "path": "/es/404/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 22
+  },
+  {
+    "width": 390,
+    "path": "/en/",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            "a[href$=\"#projects\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "passes": 24
+  },
+  {
+    "width": 390,
+    "path": "/en/projects/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 24
+  },
+  {
+    "width": 390,
+    "path": "/en/projects/jineteando-zapala/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 390,
+    "path": "/en/projects/decision-lab/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 390,
+    "path": "/en/projects/rutabase/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 390,
+    "path": "/en/404/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 22
+  },
+  {
+    "width": 1440,
+    "path": "/es/",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            "a[href$=\"#projects\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "passes": 24
+  },
+  {
+    "width": 1440,
+    "path": "/es/proyectos/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 24
+  },
+  {
+    "width": 1440,
+    "path": "/es/proyectos/jineteando-zapala/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 1440,
+    "path": "/es/proyectos/decision-lab/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 1440,
+    "path": "/es/proyectos/rutabase/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 1440,
+    "path": "/es/404/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 22
+  },
+  {
+    "width": 1440,
+    "path": "/en/",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            "a[href$=\"#projects\"] > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "passes": 24
+  },
+  {
+    "width": 1440,
+    "path": "/en/projects/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 24
+  },
+  {
+    "width": 1440,
+    "path": "/en/projects/jineteando-zapala/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 1440,
+    "path": "/en/projects/decision-lab/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 1440,
+    "path": "/en/projects/rutabase/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 25
+  },
+  {
+    "width": 1440,
+    "path": "/en/404/",
+    "violations": [],
+    "incomplete": [],
+    "passes": 22
+  }
+]

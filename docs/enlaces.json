@@ -1,0 +1,212 @@
+[
+  {
+    "url": "https://jineteandozapala.pages.dev/",
+    "status": 200,
+    "finalUrl": "https://jineteandozapala.pages.dev/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/jineteando-zapala",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/jineteando-zapala",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/infrastructure/productos.ts#L17-L24",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/infrastructure/productos.ts",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/infrastructure/productos.ts",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/infrastructure/productos.ts",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/stores/auth.ts",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/jineteando-zapala/blob/35da838e27963bed65c9078f1be4edc6ec089871/frontend/src/stores/auth.ts",
+    "ok": true
+  },
+  {
+    "url": "https://decision-lab-self.vercel.app/",
+    "status": 200,
+    "finalUrl": "https://decision-lab-self.vercel.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/decision-analytics-frontend",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/decision-analytics-frontend",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/decision-analytics-backend",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/decision-analytics-backend",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/servicios/decision.servicio.js#L31-L41",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/servicios/decision.servicio.js",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/servicios/decision.servicio.js",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/servicios/decision.servicio.js",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/repositorios/decision.repositorio.js",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/decision-analytics-backend/blob/8fad6fdb4cad5b7f0fdb6faf50db8cc9d299bb1a/src/repositorios/decision.repositorio.js",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/decision-analytics-frontend/blob/2ffd592b477726ee41de89b702f2623c4426b8bf/src/services/api.js",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/decision-analytics-frontend/blob/2ffd592b477726ee41de89b702f2623c4426b8bf/src/services/api.js",
+    "ok": true
+  },
+  {
+    "url": "https://rutabase.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://rutabase.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/calculadora-envios",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/calculadora-envios",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/utilidades/calcularPrecioEnvio.ts#L22-L27",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/utilidades/calcularPrecioEnvio.ts",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/utilidades/calcularPrecioEnvio.ts",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/utilidades/calcularPrecioEnvio.ts",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/validaciones/esquemas.ts",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/validaciones/esquemas.ts",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/servicios/almacenamiento.ts",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/calculadora-envios/blob/289e540404c4c61d490629f1ad020970b48d90f5/src/servicios/almacenamiento.ts",
+    "ok": true
+  },
+  {
+    "url": "https://deviselatam.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://deviselatam.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/Devise",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/Devise",
+    "ok": true
+  },
+  {
+    "url": "https://fit-box.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://fit-box.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/FrontendFitBox",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/FrontendFitBox",
+    "ok": true
+  },
+  {
+    "url": "https://smash-house-ten.vercel.app/",
+    "status": 200,
+    "finalUrl": "https://smash-house-ten.vercel.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/CarritoComidasFrontend",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/CarritoComidasFrontend",
+    "ok": true
+  },
+  {
+    "url": "https://gridbarbers.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://gridbarbers.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/FrontendGridBarbers",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/FrontendGridBarbers",
+    "ok": true
+  },
+  {
+    "url": "https://romamora.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://romamora.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/RomaMora-Mejorado",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/RomaMora-Mejorado",
+    "ok": true
+  },
+  {
+    "url": "https://cooperativafigueroa.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://cooperativafigueroa.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/Cooperativa-Figueroa",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/Cooperativa-Figueroa",
+    "ok": true
+  },
+  {
+    "url": "https://privacishield.netlify.app/",
+    "status": 200,
+    "finalUrl": "https://privacishield.netlify.app/",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert/Privacy-Shield",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert/Privacy-Shield",
+    "ok": true
+  },
+  {
+    "url": "https://github.com/Sannlehnert",
+    "status": 200,
+    "finalUrl": "https://github.com/Sannlehnert",
+    "ok": true
+  },
+  {
+    "url": "https://www.linkedin.com/in/santiago-agust%C3%ADn-lehnert-a0ab28378",
+    "status": 999,
+    "finalUrl": "https://www.linkedin.com/in/santiago-agust%C3%ADn-lehnert-a0ab28378",
+    "ok": false
+  },
+  {
+    "url": "https://santiagolehnert.netlify.app/img/Santiago_Lehnert_Programador_CV.pdf",
+    "status": 200,
+    "finalUrl": "https://santiagolehnert.netlify.app/img/Santiago_Lehnert_Programador_CV.pdf",
+    "ok": true
+  }
+]
