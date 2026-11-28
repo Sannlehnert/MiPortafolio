@@ -118,3 +118,18 @@ test('immutable caching is limited to exact URLs of generated Vite assets', asyn
   assert.ok(paths.some(path => path.endsWith('.webp')));
   await Promise.all(paths.map(path => page(path)));
 });
+
+test('published pages use decorative SVGs hidden from assistive technology instead of emoji glyphs', async () => {
+  const glyph = /\p{Extended_Pictographic}|\p{Regional_Indicator}|\p{Emoji_Modifier}|\uFE0E|\uFE0F|\u20E3|\u200D|[\u00D7\u2212]/u;
+  for (const path of ['/', ...publicPaths, '/404.html', '/es/404/', '/en/404/']) {
+    const html = await page(path);
+    assert.doesNotMatch(html, glyph, path);
+    const icons = [...html.matchAll(/<svg class="ui-icon"[^>]*>/g)];
+    assert.ok(icons.length > 0, path);
+    for (const [icon] of icons) {
+      assert.match(icon, /stroke="currentColor"/);
+      assert.match(icon, /aria-hidden="true"/);
+      assert.match(icon, /focusable="false"/);
+    }
+  }
+});

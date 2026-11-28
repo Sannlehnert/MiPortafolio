@@ -1,3 +1,4 @@
+import { Icon } from './Icon.jsx';
 import { useState } from 'react';
 import { archivePath, casePath, featured, localize } from '../content/site.js';
 import { Screenshot } from './Media.jsx';
@@ -7,7 +8,7 @@ const github = repo => 'https://github.com/Sannlehnert/' + repo;
 
 function External({ children, href, subject, t }) {
   return <a href={href} target="_blank" rel="noreferrer">
-    {children} <span aria-hidden="true">↗</span><span className="sr-only"> · {subject} ({t.openInNew})</span>
+    {children} <Icon name="diagonal" /><span className="sr-only"> · {subject} ({t.openInNew})</span>
   </a>;
 }
 
@@ -63,7 +64,7 @@ export function FeaturedProjects({ lang, t }) {
               <p>{localize(lang, project.summary)}</p>
               <p className="stack">{project.stack}</p>
               <a className="case-link" id={'featured-' + project.id} href={casePath(lang, project)}>
-                {t.openCase} <span aria-hidden="true">↗</span><span className="sr-only"> · {project.name}</span>
+                {t.openCase} <Icon name="diagonal" /><span className="sr-only"> · {project.name}</span>
               </a>
             </div>
           </article>
@@ -85,7 +86,7 @@ export function ProjectArchive({ items, lang, t, standalone = false }) {
         {items.map((project, i) => <ArchiveEntry key={project.id} project={project} position={i + 1} lang={lang} t={t} />)}
       </div>
       {!standalone && <a className="button outline archive-cta" id="full-archive" href={archivePath(lang)}>
-        {t.openArchive} <span aria-hidden="true">↗</span>
+        {t.openArchive} <Icon name="diagonal" />
       </a>}
     </section>
   );
@@ -109,7 +110,7 @@ function ArchiveEntry({ project, position, lang, t }) {
         <p className="stack">{project.stack}</p>
         <ProjectLinks project={project} t={t} />
         {project.no && <a className="case-link" id={'archive-' + project.id} href={casePath(lang, project)}>
-          {t.openCase} <span aria-hidden="true">↗</span><span className="sr-only"> · {project.name}</span>
+          {t.openCase} <Icon name="diagonal" /><span className="sr-only"> · {project.name}</span>
         </a>}
       </div>
       {project.featured ? panel : <details className="archive-preview">

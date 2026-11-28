@@ -37,6 +37,7 @@ html { scroll-padding-top: calc(var(--header) + 16px); }
 a { color: inherit; text-underline-offset: .24em; }
 button { color: inherit; font: inherit; cursor: pointer; }
 button, a { -webkit-tap-highlight-color: transparent; }
+.ui-icon { width: .9em; height: .9em; flex: none; vertical-align: -.1em; }
 p, h1, h2, h3, figure { margin: 0; }
 h1, h2, h3 { font-weight: 650; line-height: .99; letter-spacing: -.045em; }
 h2 { font-size: clamp(2.5rem,5.8vw,5.65rem); }
@@ -176,6 +177,7 @@ picture { display: block; min-width: 0; }
 .copy-status { min-height: 1.5em; font-size: .85rem; color: var(--on-dark); }
 .footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px 16px; padding-block: 16px; }
 .footer b { color: var(--blue); font-size: 1.2rem; margin-right: .35em; }
+.footer a { gap: .3em; }
 .case-head { padding-top: clamp(28px,5vw,72px); padding-bottom: 24px; }
 .case-head > .eyebrow { margin-top: 14px; }
 .case-head h1 { font-size: clamp(3.3rem,9.5vw,9.25rem); margin-block: 12px; overflow-wrap: anywhere; }

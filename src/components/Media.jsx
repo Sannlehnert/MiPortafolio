@@ -1,3 +1,4 @@
+import { Icon } from './Icon.jsx';
 import { useEffect, useId, useRef } from 'react';
 import { getMedia } from '../content/media.js';
 
@@ -43,7 +44,7 @@ export function ScreenshotDialog({ media, onClose, t }) {
       onKeyDown={containTab} onCancel={event => { event.preventDefault(); onClose(); }}>
       <header>
         <h2 id={titleId}>{media.title}</h2>
-        <button type="button" className="text-button" ref={close} onClick={onClose}>{t.close} <span aria-hidden="true">×</span></button>
+        <button type="button" className="text-button" ref={close} onClick={onClose}>{t.close} <Icon name="close" /></button>
       </header>
       <div className="viewer-scroll" ref={scroll} tabIndex={0} role="region" aria-label={t.scrollImage}>
         <Screenshot path={media.path} alt={media.alt} sizes="(max-width: 600px) 700px, 100vw" priority />

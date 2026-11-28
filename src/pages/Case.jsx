@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon.jsx';
 import { useId, useState } from 'react';
 import { ProjectLinks } from '../components/Projects.jsx';
 import { Screenshot, ScreenshotDialog } from '../components/Media.jsx';
@@ -15,7 +16,7 @@ function TechnicalEvidence({ technical, l, t, id }) {
       <ol>{technical.steps.map(step => <li key={step.es}>{l(step)}</li>)}</ol>
       <h3 id={region} className="eyebrow">{t.snippet} · {technical.file}</h3>
       <pre tabIndex={0} role="region" aria-labelledby={region}><code>{technical.code}</code></pre>
-      <a href={technical.source} target="_blank" rel="noreferrer">{t.source} <span aria-hidden="true">↗</span><span className="sr-only"> ({t.openInNew})</span></a>
+      <a href={technical.source} target="_blank" rel="noreferrer">{t.source} <Icon name="diagonal" /><span className="sr-only"> ({t.openInNew})</span></a>
       <p className="technical-limit">{l(technical.limit)}</p>
     </section>
   );
@@ -47,7 +48,7 @@ function CaseEvidence({ project, l, t }) {
         </figure>
         <button className="button outline" type="button" disabled={!ready} onClick={event => {
           setOpened({ opener: event.currentTarget, title: project.name + ' / ' + t.enlarge, path, alt });
-        }}>{t.enlarge} <span aria-hidden="true">↗</span></button>
+        }}>{t.enlarge} <Icon name="diagonal" /></button>
       </div>
       <div id="case-view-system" hidden={view !== 'system'}>{technical}</div>
       {opened && <ScreenshotDialog media={opened} t={t} onClose={() => setOpened(null)} />}
@@ -62,7 +63,7 @@ export function CasePage({ project, lang, t }) {
   return (
     <article className="shell case-page">
       <header className="case-head">
-        <a className="case-link" id="case-archive" href={archivePath(lang)}>← {t.archive}</a>
+        <a className="case-link" id="case-archive" href={archivePath(lang)}><Icon name="left" /> {t.archive}</a>
         <p className="eyebrow">{t.case} / {project.no}</p>
         <h1 tabIndex={-1}>{project.name}<span>.</span></h1>
         <p className="case-lead">{l(study.tagline)}</p>
@@ -89,7 +90,7 @@ export function CasePage({ project, lang, t }) {
                 {id === 'evidence' && <>
                   <aside className="scope-note"><h3 className="eyebrow">{t.limits}</h3><p>{l(study.limit)}</p></aside>
                   <ul className="source-list">{study.sources.map(source => <li key={source.url}>
-                    <a href={source.url} target="_blank" rel="noreferrer">{l(source.label)} <span aria-hidden="true">↗</span><span className="sr-only"> ({t.openInNew})</span></a>
+                    <a href={source.url} target="_blank" rel="noreferrer">{l(source.label)} <Icon name="diagonal" /><span className="sr-only"> ({t.openInNew})</span></a>
                   </li>)}</ul>
                 </>}
               </section>
@@ -98,7 +99,7 @@ export function CasePage({ project, lang, t }) {
         </div>
       </div>
       <div className="next-case"><p className="eyebrow">{t.next} / {next.no}</p>
-        <a id="next-case" href={casePath(lang, next)}>{next.name} <span aria-hidden="true">↗</span></a>
+        <a id="next-case" href={casePath(lang, next)}>{next.name} <Icon name="diagonal" /></a>
       </div>
     </article>
   );

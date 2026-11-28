@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon.jsx';
 import { CvLink } from '../components/Layout.jsx';
 import { Screenshot } from '../components/Media.jsx';
 import { FeaturedProjects, ProjectArchive, ProjectPicker } from '../components/Projects.jsx';
@@ -12,7 +13,7 @@ export function Home({ lang, t }) {
         <p className="hero-role" lang="en">Full Stack Developer</p>
         <p className="hero-value">{t.intro}</p>
         <div className="hero-actions">
-          <a className="button" href="#projects">{t.explore} <span aria-hidden="true">↓</span></a>
+          <a className="button" href="#projects">{t.explore} <Icon name="down" /></a>
           <CvLink t={t} className="button outline" />
         </div>
       </div>
@@ -45,7 +46,7 @@ export function Home({ lang, t }) {
           return <article key={item.tech} className="capability">
             <h3>{localize(lang, item.title)}</h3><p>{localize(lang, item.text)}</p>
             <p className="stack">{item.tech}</p>
-            <a id={'skill-' + item.tech.split(' ')[0]} className="case-link" href={casePath(lang, project)}>{project.name} <span aria-hidden="true">↗</span></a>
+            <a id={'skill-' + item.tech.split(' ')[0]} className="case-link" href={casePath(lang, project)}>{project.name} <Icon name="diagonal" /></a>
           </article>;
         })}
       </div>

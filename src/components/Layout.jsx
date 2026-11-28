@@ -1,10 +1,11 @@
+import { Icon } from './Icon.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { archivePath, cv, email, homePath, profiles, routePath } from '../content/site.js';
 import { useHydrated } from './useHydrated.js';
 
 export function CvLink({ t, className }) {
   return <a href={cv} className={className} target="_blank" rel="noreferrer">
-    {t.cv} <span aria-hidden="true">↗</span><span className="sr-only"> ({t.cvNote}, {t.openInNew})</span>
+    {t.cv} <Icon name="diagonal" /><span className="sr-only"> ({t.cvNote}, {t.openInNew})</span>
   </a>;
 }
 
@@ -51,8 +52,8 @@ export function Header({ route, t }) {
           aria-label={languageLabel} onClick={changeLanguage}>{other.toUpperCase()}</a>
         <details className="menu-disclosure" ref={menu} suppressHydrationWarning>
           <summary className="menu-toggle" ref={trigger} aria-controls="mobile-navigation">
-            <span className="menu-closed">{t.menu} <span aria-hidden="true">+</span></span>
-            <span className="menu-open">{t.close} <span aria-hidden="true">−</span></span>
+            <span className="menu-closed">{t.menu} <Icon name="plus" /></span>
+            <span className="menu-open">{t.close} <Icon name="minus" /></span>
           </summary>
           <Navigation route={route} t={t} mobile onClick={event => {
             if (event.target.closest('a')) menu.current.open = false;
@@ -87,7 +88,7 @@ export function Contact({ t }) {
         </div>
         <div className="link-row">
           {Object.entries(profiles).map(([name, href]) => <a key={name} href={href} target="_blank" rel="noreferrer">
-            {name} <span aria-hidden="true">↗</span><span className="sr-only"> ({t.openInNew})</span>
+            {name} <Icon name="diagonal" /><span className="sr-only"> ({t.openInNew})</span>
           </a>)}
           <CvLink t={t} />
         </div>
@@ -97,7 +98,7 @@ export function Contact({ t }) {
 }
 
 export function Footer({ t }) {
-  return <footer className="shell footer"><span><b>[sl]</b> Santiago Lehnert</span><a href="#top">{t.footer} ↑</a></footer>;
+  return <footer className="shell footer"><span><b>[sl]</b> Santiago Lehnert</span><a href="#top">{t.footer} <Icon name="up" /></a></footer>;
 }
 
 // Native pages preserve history and scroll. Store focus per history entry for reloads without bfcache.
