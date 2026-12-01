@@ -1,37 +1,64 @@
-# Índice Vivo V2.2
+# Índice Vivo · Portafolio Full Stack
 
-Portfolio bilingüe de Santiago Lehnert. React y Vite generan HTML estático para la home, el archivo y los tres casos de estudio en español e inglés. La home muestra la presentación profesional antes de los proyectos y permite descubrir las diez piezas. Las capturas y los fragmentos de código proceden de las aplicaciones y repositorios originales.
+**A bilingual portfolio that presents software projects through technical case studies.**
 
-## Ejecutar
+Índice Vivo reúne proyectos personales, académicos y colaborativos de Santiago Lehnert. Organiza cada caso alrededor del problema, las decisiones de implementación y las referencias técnicas que se pueden revisar.
 
-Usá Node.js 24. La versión de la revisión local figura en .nvmrc.
+![Caso de RutaBase en el portafolio, con el encabezado y la descripción del proyecto en español](docs/assets/caso-rutabase.webp)
+
+## Qué incluye
+
+- Home, archivo de proyectos y casos de estudio en español e inglés. La versión 2.2 reúne diez fichas y tres casos.
+- HTML prerenderizado por ruta, sitemap, metadatos localizados y páginas 404.
+- Catálogo y textos en archivos de contenido. Cada caso puede enlazar su propio repositorio o referencias técnicas.
+- CV público local con correo y enlaces de contacto. El PDF candidato elimina el teléfono.
+
+## Arquitectura
+
+```mermaid
+flowchart LR
+    Content["Catálogo, casos y rutas"] --> React["Vistas React bilingües"]
+    React --> Vite["Build cliente y SSR con Vite"]
+    Vite --> Prerender["Prerender, sitemap y 404"]
+    Prerender --> Dist["dist para hosting estático"]
+```
+
+| Ruta | Responsabilidad |
+|---|---|
+| `src/content/` | Catálogo, casos, idiomas, rutas y medios. |
+| `src/pages/`, `src/components/` | Vistas y componentes compartidos. |
+| `src/entry-client.jsx`, `src/entry-server.jsx` | Hidratación cliente y render en build. |
+| `scripts/prerender.mjs` | Generación de HTML, sitemap, robots y cabeceras de assets. |
+| `public/img/`, `static/img/` | Copias del CV público. El build sirve el archivo de `public/`. |
+
+## Ejecutar y revisar
+
+Usá la versión de Node.js de `.nvmrc`. El portafolio se ejecuta sin servidor de aplicaciones, base de datos ni variables de entorno obligatorias.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Para revisar la distribución final:
+Para revisar el artefacto de producción:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-Abrí http://localhost:4173/es/. Lint con `npm run lint`. Pruebas del resultado de build con `npm test`. Revisión HTTP de enlaces externos con `npm run check:links -- docs/enlaces.json`. Las comprobaciones de build necesitan compilar primero.
+Abrí `http://localhost:4173/es/`. Ejecutá `npm run lint` para lint y `npm test` después de compilar. `npm run check:links -- docs/enlaces.json` consulta URLs externas. El artefacto estático se escribe en `dist/`.
 
-Para repetir axe en PowerShell, ejecutá `$env:PORTFOLIO_QA='1'; npm run preview` y abrí una ruta con `?axe`. El resultado JSON está en `#axe-result`. Para medir inicio local usá `?axe&mode=metrics` y leé `#perf-result`. Estas rutas de diagnóstico pertenecen al servidor local de revisión.
+En PowerShell, `$env:PORTFOLIO_QA='1'; npm run preview` habilita diagnósticos locales. Abrí una ruta con `?axe` y consultá `#axe-result`. Usá `?axe&mode=metrics` y `#perf-result` para observar métricas locales. Esas rutas pertenecen al servidor de revisión.
 
-## Código y documentación
+## Estado y autoría
 
-- `src/content/site.js` define las rutas, navegaciones, metadatos y textos de interfaz.
-- `src/content/projects.json` contiene el catálogo central. `cases.json` contiene el relato y las referencias de los casos; se carga al abrirlos.
-- `src/pages` y `src/components` comparten el contenido y la presentación. `src/styles.css` define los tokens y estilos del sistema.
-- `scripts/prerender.mjs` genera el HTML, sitemap y robots. `static` contiene el CV, el favicon y las imágenes sociales.
+Portafolio personal de Santiago Lehnert. El trabajo propio se identifica en las fichas y en sus referencias. Los permisos de publicación sobre código, marcas, imágenes y datos de terceros se resuelven por proyecto. La publicación del CV corregido y el retiro de sus copias anteriores quedan pendientes.
+
+- [Contenido editable de los casos](src/content/cases.json)
+- [Código de RutaBase](https://github.com/Sannlehnert/calculadora-envios)
 - [Informe, arquitectura y checklist](docs/entrega-v2-2.md)
 - [Inventario y evidencia técnica](docs/evidencia-proyectos.md)
 - [Seguimiento de los 28 hallazgos originales](docs/auditoria-seguimiento.md)
 - [Control de calidad final de V2.2](docs/control-calidad-v2-2.md)
 - [Checklist de publicación](docs/checklist-publicacion-v2-2.md)
-
-La salida de despliegue preparada es `dist/`. La presente revisión se realizó en `feat/portfolio-v2-2` sobre el commit base `c15ff1e`, desde una copia limpia. La publicación requiere autorización expresa.
